@@ -1,0 +1,8 @@
+# Damai Ticket Helper - Dependencies
+
+# Core
+playwright>=1.40.0
+PyQt6>=6.6.0
+
+# Utils
+aiofiles>=23.2.1

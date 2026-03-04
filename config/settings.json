@@ -1,0 +1,33 @@
+{
+  "ticket": {
+    "target_url": "https://m.damai.cn/damai/detail/item.html?itemId=1013612085142",
+    "ticket_price": "",
+    "ticket_count": 1,
+    "seat_preference": []
+  },
+  "browser": {
+    "headless": false,
+    "slow_mo": 100,
+    "timeout": 30000,
+    "user_agent": "",
+    "proxy": "",
+    "mobile_emulation": true,
+    "device": "iPhone 13 Pro",
+    "use_persistent": false,
+    "user_data_dir": "",
+    "use_cdp": true,
+    "cdp_endpoint": "http://127.0.0.1:9222"
+  },
+  "grab": {
+    "max_retry": 100,
+    "retry_interval": 0.3,
+    "pre_start_seconds": 60,
+    "auto_submit": true,
+    "use_exponential_backoff": true,
+    "max_backoff": 2.0
+  },
+  "account": {
+    "phone": "",
+    "cookies_file": "config/cookies.json"
+  }
+}
